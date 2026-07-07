@@ -1,9 +1,9 @@
-import { createFileRoute } from '@tanstack/react-router'
-import { Layout, LayoutContent, Text } from '@astryxdesign/core'
+import { Layout, LayoutContent, Text } from "@astryxdesign/core";
+import { createFileRoute } from "@tanstack/react-router";
 
-export const Route = createFileRoute('/blank')({
+export const Route = createFileRoute("/blank")({
   component: BlankPage,
-})
+});
 
 function BlankPage() {
   return (
@@ -14,5 +14,5 @@ function BlankPage() {
         </LayoutContent>
       }
     />
-  )
+  );
 }

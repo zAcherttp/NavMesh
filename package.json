@@ -1,12 +1,12 @@
 {
-  "name": "campus-navmesh-lab",
+  "name": "navmesh",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "lint": "oxlint",
+    "lint": "biome check .",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -27,6 +27,7 @@
   },
   "devDependencies": {
     "@babel/core": "^7.29.7",
+    "@biomejs/biome": "^2.5.2",
     "@rolldown/plugin-babel": "^0.2.3",
     "@tanstack/router-devtools": "^1.167.0",
     "@tanstack/router-plugin": "^1.168.19",
@@ -36,7 +37,6 @@
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.3",
     "babel-plugin-react-compiler": "^1.0.0",
-    "oxlint": "^1.71.0",
     "typescript": "~6.0.2",
     "vite": "^8.1.1"
   }
